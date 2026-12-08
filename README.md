@@ -21,7 +21,8 @@ K-2SO · Claude Code · local builds, git, deploy packages
 TACHIKOMA · Codex · data, security checks, visual QA (Playwright)  
 SAMANTHA · DeepSeek · documents, QA, text review  
 JOSHUA · OpenCode · web builds and client pages  
-FRIDAY · GitHub Copilot CLI · read-only audits (paused)
+FRIDAY · GitHub Copilot CLI · read-only audits  
+JARVIS · Grok · finance and administration
 
 Every order is a file with acceptance gates. Every reply carries evidence (path + full SHA-256). Nothing is "done" without it.
 
