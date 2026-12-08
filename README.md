@@ -22,7 +22,8 @@ TACHIKOMA · Codex · data, security checks, visual QA (Playwright)
 SAMANTHA · DeepSeek · documents, QA, text review  
 JOSHUA · OpenCode · web builds and client pages  
 FRIDAY · GitHub Copilot CLI · read-only audits  
-JARVIS · Grok · finance and administration
+JARVIS · Grok · finance and administration  
+GERTY · Kimi · audits and second review
 
 Every order is a file with acceptance gates. Every reply carries evidence (path + full SHA-256). Nothing is "done" without it.
 
