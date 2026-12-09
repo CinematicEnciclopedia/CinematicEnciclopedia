@@ -30,3 +30,19 @@ I build websites and AI systems for small businesses. I work with AI agents: I d
 | [portes-qualitat](https://github.com/CinematicEnciclopedia/portes-qualitat) | Small quality checks: lost accents in text files, and post-quantum TLS support of a website. |
 
 Small, plain tools. Read them before you run them.
+
+
+## Learning in public
+
+Full Stack Open, University of Helsinki: Parts 0–7, 158 exercises, course certificate.
+
+| Repository | What it is |
+|---|---|
+| [fullstackopen-exercices](https://github.com/CinematicEnciclopedia/fullstackopen-exercices) | All the course exercises |
+| [fullstackopen-phonebook](https://github.com/CinematicEnciclopedia/fullstackopen-phonebook) | Phonebook app (course exercises) |
+| [fullstackopen-bloglist](https://github.com/CinematicEnciclopedia/fullstackopen-bloglist) | Part 4: blog list backend |
+| [fullstackopen-bloglist-frontend](https://github.com/CinematicEnciclopedia/fullstackopen-bloglist-frontend) | Part 5: frontend, component tests, Playwright E2E |
+| [fullstackopen-part6](https://github.com/CinematicEnciclopedia/fullstackopen-part6) | Part 6 exercises |
+| [fullstackopen-part7](https://github.com/CinematicEnciclopedia/fullstackopen-part7) | Part 7: React hooks, Vite, blog list extensions |
+
+Catalan · Spanish · English
