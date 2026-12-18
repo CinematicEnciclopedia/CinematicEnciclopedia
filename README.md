@@ -22,6 +22,11 @@ I build websites and AI systems for small businesses. I work with AI agents: I d
 *CA: Faig webs i sistemes d'IA. Dirigeixo agents d'IA, i llegeixo i verifico el codi abans de lliurar-lo.*
 *ES: Hago webs y sistemas de IA. Dirijo agentes de IA, y leo y verifico el código antes de entregarlo.*
 
+### La IA no és opcional · [vídeo 01](https://youtube.com/shorts/CcQKk3L5bDo)
+Per què l'ha de fer servir tothom a l'empresa: qui atén, qui ven i qui decideix. Vídeo fet amb IA amb Magnific. La veu és meva.
+Por qué tiene que usarla todo el mundo en la empresa. Vídeo hecho con IA con Magnific. La voz es mía.
+[Sala de reunions](https://danielarenas.cat/ca/sala/) · [Sala de reuniones](https://danielarenas.cat/sala/)
+
 ## My toolbox
 
 | Repository | What it is |
